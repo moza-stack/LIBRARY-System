@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\migrations\\20260707122708_library1create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\migrations\\20260707122708_library1create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\requestmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\requestmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|c:\\users\\mozam\\downloads\\mmoza\\library management system\\library management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D0CFC0-1F63-FB05-B879-E1689F0319B2}|Library management system\\Library management system.csproj|solutionrelative:library management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260707122708_library1Create.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Migrations\\20260707122708_library1Create.cs",
+              "RelativeDocumentMoniker": "Library management system\\Migrations\\20260707122708_library1Create.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Migrations\\20260707122708_library1Create.cs",
+              "RelativeToolTip": "Library management system\\Migrations\\20260707122708_library1Create.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T12:27:08.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "Library management system\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\LibraryContext.cs",
+              "RelativeToolTip": "Library management system\\LibraryContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:35:58.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Book.cs",
+              "RelativeToolTip": "Library management system\\Models\\Book.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswDUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:28:15.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Member.cs",
+              "RelativeToolTip": "Library management system\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:23:51.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Employee.cs",
+              "RelativeToolTip": "Library management system\\Models\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:15:13.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Admin.cs",
+              "RelativeToolTip": "Library management system\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:10:33.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Library.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Library.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Library.cs",
+              "RelativeToolTip": "Library management system\\Models\\Library.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:06:16.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vendor.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Vendor.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Vendor.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Vendor.cs",
+              "RelativeToolTip": "Library management system\\Models\\Vendor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:01:28.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Author.cs",
+              "RelativeToolTip": "Library management system\\Models\\Author.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:47:58.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Publisher.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\Publisher.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\Publisher.cs",
+              "RelativeToolTip": "Library management system\\Models\\Publisher.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:56:53.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RequestMember.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\RequestMember.cs",
+              "RelativeDocumentMoniker": "Library management system\\Models\\RequestMember.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Models\\RequestMember.cs",
+              "RelativeToolTip": "Library management system\\Models\\RequestMember.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T11:12:37.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Program.cs",
+              "RelativeDocumentMoniker": "Library management system\\Program.cs",
+              "ToolTip": "C:\\Users\\mozam\\Downloads\\mmoza\\Library management system\\Library management system\\Program.cs",
+              "RelativeToolTip": "Library management system\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:46:31.063Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
